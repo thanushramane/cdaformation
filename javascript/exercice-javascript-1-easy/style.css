@@ -1,0 +1,4 @@
+body { font-family: Arial, sans-serif; padding: 25px; background: #eee; }
+.card { max-width: 350px; margin: auto; padding: 20px; border-radius: 8px; background: white; color: #222; }
+.card--dark { background: #222; color: white; }
+button { padding: 8px; cursor: pointer; }

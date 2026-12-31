@@ -1,0 +1,18 @@
+PARTIE 1
+1. Schéma http ; hôte www.example.com ; port 80 ; chemin / ; paramètres et fragment : aucun. Requête : /, hôte www.example.com.
+2. Schéma http ; hôte localhost ; port 3000 ; chemin /api/users ; page=2, limit=20 ; fragment : aucun. Requête : /api/users?page=2&limit=20.
+3. Schéma https ; hôte shop.example.fr ; port 8443 ; chemin /products/42 ; color=red, size=m ; fragment reviews. Requête : /products/42?color=red&size=m. Le fragment ne part pas au serveur.
+4. Schéma https ; hôte api.example.com ; port 443 ; chemin /v1/search ; q=café crème, sort=-price ; fragment : aucun. Requête : /v1/search?q=caf%C3%A9%20cr%C3%A8me&sort=-price.
+
+PARTIE 2
+1. Oui : https, même hôte, port https par défaut 443.
+2. Non : protocole et port différents.
+3. Non : hôte différent.
+4. Non : port 8443 au lieu de 443.
+
+PARTIE 3
+image.png -> https://example.com/blog/2026/image.png
+/image.png -> https://example.com/image.png
+../image.png -> https://example.com/blog/image.png
+?page=2 -> https://example.com/blog/2026/article.html?page=2
+#comments -> https://example.com/blog/2026/article.html#comments

@@ -27,7 +27,7 @@ Ouvrir les fichiers index.html dans un navigateur. Pour les exercices JavaScript
 - HTTP : script testé sur localhost. Les observations des services publics sont des résultats attendus, pas des mesures vérifiées ; compléter les relevés réels avec les commandes fournies.
 - Git : dépôt de recettes local avec 7 commits et tag annoté ; publication SSH non réalisée. Le fichier bundle préserve l'historique.
 - Terminal : script exécuté localement ; vérification ShellCheck en ligne non effectuée.
-- Positionnement avancé : la page renvoie vers un jeu Grid Garden interactif sans exercice identifié Easy à déposer dans GitHub. Le jeu n'a pas été réalisé.
+- Positionnement avancé : la page renvoie vers un jeu Grid Garden interactif sans exercice identifié Easy à déposer dans GitHub. Le jeu n'a pas été réalisé ; un exemple de pratique CSS Grid est fourni dans css/exercice-grid-garden.
 - Aucun exercice Medium ou Hard ajouté.
 - Le formateur demande un dépôt nommé current-training ; le dépôt demandé ici est cdaformation. Vérifier ce nom avec le formateur avant la remise officielle.
 - Les exercices doivent être relus, compris et validés avec le formateur. Les solutions sont préparées avec assistance.

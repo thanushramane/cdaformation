@@ -1,0 +1,23 @@
+PARTIE 1 - Réponses attendues (réseau externe non testé).
+1. curl -i http://github.com
+   Attendu : redirection 301/302 vers https://github.com via Location.
+   curl -sL -o /dev/null -w "%{http_code} %{num_redirects}\n" http://github.com
+   Attendu : 200 et au moins une redirection. Codes exacts à relever.
+2. curl -I https://httpbin.org/json
+   curl -I https://httpbin.org/html
+   Attendu : application/json et text/html (document HTML). 
+3. curl -v https://httpbin.org/get
+   IP variable à relever. Requête GET /get, Host: httpbin.org, User-Agent: curl, Accept: */*. Statut attendu 200. HTTP/2 possible.
+
+PARTIE 2 - Réponses attendues.
+1. curl -s -G https://httpbin.org/get --data-urlencode "city=Lyon" --data-urlencode "q=café crème"
+   URL encodée avec city=Lyon et q=caf%C3%A9%20cr%C3%A8me (ou +).
+   args : city = Lyon, q = café crème.
+2. curl -s https://httpbin.org/post -H "Content-Type: application/json" -d '{"title": "Mon article", "published": false}'
+   json : objet avec title et published.
+   curl -s https://httpbin.org/post -d '{"title": "Mon article", "published": false}'
+   json : null ; curl utilise application/x-www-form-urlencoded par défaut ; le contenu peut apparaître dans form. Le serveur ne l'interprète pas comme JSON.
+3. curl -s -o /dev/null -w "%{http_code}\n" https://httpbin.org/bearer
+   Attendu 401.
+   curl -s -o /dev/null -w "%{http_code}\n" -H "Authorization: Bearer mon-jeton" https://httpbin.org/bearer
+   Attendu 200. Le jeton fictif permet de simuler une authentification.

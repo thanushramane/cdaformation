@@ -1,0 +1,5 @@
+.garden { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 100px); gap: 8px; max-width: 600px; }
+.garden div { padding: 10px; }
+.carrot { grid-column: 1 / 3; background: orange; }
+.salad { grid-column: 3; grid-row: 1 / 3; background: lightgreen; }
+.water { grid-column: 1 / 3; background: lightblue; }

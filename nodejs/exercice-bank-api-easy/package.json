@@ -1,0 +1,1 @@
+{"name":"bank-api-easy","type":"module","private":true,"scripts":{"dev":"node --watch step-3-json-api/server.js","start":"node step-3-json-api/server.js"}}

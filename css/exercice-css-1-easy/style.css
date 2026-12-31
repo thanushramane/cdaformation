@@ -1,0 +1,21 @@
+p {
+  color: #333;
+  font-size: 16px;
+  margin: 12px;
+}
+.important {
+  color: darkblue;
+  font-weight: bold;
+}
+#message {
+  color: darkgreen;
+  font-size: 20px;
+}
+.conteneur {
+  padding: 10px;
+  background-color: #eee;
+}
+.conteneur p {
+  border-left: 3px solid steelblue;
+  padding-left: 10px;
+}
